@@ -15,32 +15,7 @@ vai aparecer várias opções escolha a opção  "Server Only"
 ![image](https://user-images.githubusercontent.com/68756450/231371071-aa5f5e98-d006-4703-bbaa-5b536824f832.png)
 
 
-depois click em next
 
-Ainda precisamos configurar as váriáveis do sistema para poder nosso MySQL funcionar corretamente
-para isso vá a todo o caminho e encontre a pasta bin
-
-![image](https://user-images.githubusercontent.com/68756450/231375046-116310e9-94e2-4480-ac1f-816ff09ddfc1.png)
-
-selecione e copie o caminho todo
-
-![image](https://user-images.githubusercontent.com/68756450/231375485-e3405222-f8d9-4425-9a59-1a5afc0411be.png)
-
-depois vá a pesquisa do seu windows e digite Editar variáveis do sistema
-
-![image](https://user-images.githubusercontent.com/68756450/231376081-56a89bac-5320-4499-80ca-ee4c7f9765c1.png)
-
-Depois click em  Variáveis de Ambiente
-
-![image](https://user-images.githubusercontent.com/68756450/231376712-7f1c7dab-2c1e-4067-8b4a-1c31c44181c8.png)
-
-Depois Selecine a opção Path
-
-![image](https://user-images.githubusercontent.com/68756450/231377142-e21ce50c-e47c-4d78-947a-4f337fe36f86.png)
-
-Depois click no botão editar
-
-![image](https://user-images.githubusercontent.com/68756450/231377710-e90b2fd9-b41a-49bf-94e1-e1ab77182778.png)
 
 
 
@@ -82,4 +57,32 @@ Deixe as duas opções marcadas para startar o MySQL assim que o sistema operaci
 Depois click em Finish
 
 ![image](https://user-images.githubusercontent.com/68756450/231373300-debd6e6d-e1ff-48ee-8fbf-644caaa5367e.png)
+
+
+depois click em next
+
+Ainda precisamos configurar as váriáveis do sistema para poder nosso MySQL funcionar corretamente
+para isso vá a todo o caminho e encontre a pasta bin
+
+![image](https://user-images.githubusercontent.com/68756450/231375046-116310e9-94e2-4480-ac1f-816ff09ddfc1.png)
+
+selecione e copie o caminho todo
+
+![image](https://user-images.githubusercontent.com/68756450/231375485-e3405222-f8d9-4425-9a59-1a5afc0411be.png)
+
+depois vá a pesquisa do seu windows e digite Editar variáveis do sistema
+
+![image](https://user-images.githubusercontent.com/68756450/231376081-56a89bac-5320-4499-80ca-ee4c7f9765c1.png)
+
+Depois click em  Variáveis de Ambiente
+
+![image](https://user-images.githubusercontent.com/68756450/231376712-7f1c7dab-2c1e-4067-8b4a-1c31c44181c8.png)
+
+Depois Selecine a opção Path
+
+![image](https://user-images.githubusercontent.com/68756450/231377142-e21ce50c-e47c-4d78-947a-4f337fe36f86.png)
+
+Depois click no botão editar
+
+![image](https://user-images.githubusercontent.com/68756450/231377710-e90b2fd9-b41a-49bf-94e1-e1ab77182778.png)
 
