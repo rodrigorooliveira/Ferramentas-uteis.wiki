@@ -86,3 +86,29 @@ Depois click no botão editar
 
 ![image](https://user-images.githubusercontent.com/68756450/231377710-e90b2fd9-b41a-49bf-94e1-e1ab77182778.png)
 
+Depois click em novo
+
+![image](https://user-images.githubusercontent.com/68756450/231920935-717be97d-1b59-4c0e-b97b-6f5e96db0f19.png)
+
+ao aparecer novo campo cole o caminho copiado anteriormente e depois click no botão ok
+
+agora basta ir ao prompt de comando e digitar mysql --version
+
+![image](https://user-images.githubusercontent.com/68756450/231921899-a345184c-9003-4f12-a416-d653848af34e.png)
+
+ou procurar no windows
+
+![image](https://user-images.githubusercontent.com/68756450/231922303-93e4fd78-1628-466e-a5f2-797382e7dd74.png)
+
+digite a senha cadasrada e pronto!!!
+
+![image](https://user-images.githubusercontent.com/68756450/231922431-ec2746d9-fa96-4b7d-abd5-14b0ea3895bc.png)
+
+![image](https://user-images.githubusercontent.com/68756450/231922523-17105a79-7cd9-47f4-a02e-d8df5a0ec515.png)
+
+
+
+
+
+
+
