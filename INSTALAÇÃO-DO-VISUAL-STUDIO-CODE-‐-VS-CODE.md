@@ -30,3 +30,9 @@ Aceita os termos do contrato:
 Continuo a clicar no botão próximo:
 
 ![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/23433bd6-e9a7-41e7-bc79-f7f1dc759dfc)
+
+PASSO
+
+Deixamos as opções marcadas conforme a imagem abaixo e clica-se novamente em próximo:
+
+![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/171f9f1f-0980-4011-8eec-f19e434bb4d8)
