@@ -13,3 +13,10 @@ PASSO
 Depois clica-se em Community Server:
 
 ![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/121934eb-af7d-43bb-809d-1a6115057dff)
+
+PASSO
+
+Depois clica-se em Tools:
+![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/8fe5d45e-0614-4a59-8e91-5a170c4feb93)
+
+
