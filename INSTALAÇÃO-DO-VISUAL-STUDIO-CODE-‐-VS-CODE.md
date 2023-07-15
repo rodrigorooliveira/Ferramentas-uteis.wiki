@@ -42,3 +42,7 @@ Deixamos as opções marcadas conforme a imagem abaixo e clica-se novamente em p
 Depois click sobre o botão instalar:
 
 ![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/4a3c3947-a1a0-4c32-818f-44908e34a63c)
+
+Aguardamos o final da instalação:
+
+![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/a9bac4e2-389f-4125-9143-457384cff87f)
