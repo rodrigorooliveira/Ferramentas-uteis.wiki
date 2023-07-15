@@ -33,7 +33,16 @@ Depois click MongoDB Compass GUI, versão interface gráfica do Mongo:
 ***
 ## # Agora vamos Testar o MongoDB
 
+***
+
 PASSO
  Vá ao prompt de comando do Windows e digite comando:
 
 _### mongod_
+
+![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/cfb376e7-4bef-4b8f-becd-076a75ef5f1a)
+
+deverá aparecer uma tela como a imagem abaixo:
+
+
+
