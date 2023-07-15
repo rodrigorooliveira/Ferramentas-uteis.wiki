@@ -69,12 +69,12 @@ Digite ==> editar variáveis de Ambiente
 
 click em  Variáveis de ambiente conforme aponta a seta vermelha acima.
 
-PASSO
+3. PASSO
 
 ![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/458cf1f2-83a1-4eff-8ee4-d14f71158547)
 
 
-PASSO
+4. PASSO
 
 procure todo o caminho desde a raiz do sistema aonde foi instalado o seu MongoDB;
 fica instalado em c:/Arquivos de programas
@@ -82,7 +82,7 @@ veja:
 
 ![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/357ada65-6caf-4078-a417-0244359e8af3)
 
-PASSO
+5. PASSO
 
 vá entrando nas pastas até chegar na pasta bin, veja:
 
@@ -91,3 +91,9 @@ vá entrando nas pastas até chegar na pasta bin, veja:
 copie todo o caminho até chegar em bin (copie com as teclas de Atalho Ctrl + c):
 
 ![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/33b0bb66-d33c-4adb-8628-b8eb4da74853)
+
+6. PASSO
+
+Depois voltamos ao passo 3 novamente em variáveis de ambiente:
+
+
