@@ -16,6 +16,7 @@ Aguardo o download do arquivo de instalação geralmente fica na pasta DownLoad 
 
 ![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/d2550c89-0169-4ba8-90f3-3ee22285dd10)
 
+
 click (duas vezes) sobre o arquivo para começar a instalação
 
 4. PASSO
@@ -23,3 +24,9 @@ click (duas vezes) sobre o arquivo para começar a instalação
 Aceita os termos do contrato:
 
 ![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/ad48d941-e20a-4a77-84b5-01f80315ceba)
+
+5. PASSO
+
+Continuo a clicar no botão próximo:
+
+![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/23433bd6-e9a7-41e7-bc79-f7f1dc759dfc)
