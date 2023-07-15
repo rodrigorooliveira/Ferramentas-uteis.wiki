@@ -30,3 +30,10 @@ Depois click MongoDB Compass GUI, versão interface gráfica do Mongo:
 ![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/3ff13070-ca20-4816-9a3e-5ae6f98d7264)
 
 
+***
+# Agora vamos Testar se o MongoDB
+
+PASSO
+ Vá ao prompt de comando do Windows e digite comando:
+
+_### mongod_
