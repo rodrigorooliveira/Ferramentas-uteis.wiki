@@ -61,3 +61,6 @@ PASSO
 
 Vá na busca do seu sistema Windows:
 
+![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/1a289ab0-368e-477c-a51f-18aa3a4e2cbb)
+
+Digite ==> editar variáveis do sistema
