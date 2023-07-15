@@ -51,3 +51,9 @@ Basta clicar em concluir:
 
 ![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/a92b4c74-5efc-4908-af4e-c2e052e4c71e)
 
+pronto!!!!
+
+Bônus!!!!
+
+***
+Segue o link do vídeo de como configurar seu VS Code ==> [Aqui](https://www.youtube.com/watch?v=y24OsLK6rP8)
