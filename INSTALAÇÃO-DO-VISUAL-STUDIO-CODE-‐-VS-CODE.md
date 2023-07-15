@@ -45,4 +45,4 @@ Depois click sobre o botão instalar:
 
 Aguardamos o final da instalação:
 
-![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/a9bac4e2-389f-4125-9143-457384cff87f)
+![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/eb946358-134e-43ff-81a5-6200a058d135)
