@@ -37,7 +37,7 @@ Deixamos as opções marcadas conforme a imagem abaixo e clica-se novamente em p
 
 ![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/171f9f1f-0980-4011-8eec-f19e434bb4d8)
 
-PASSO
+7. PASSO
 
 Depois click sobre o botão instalar:
 
