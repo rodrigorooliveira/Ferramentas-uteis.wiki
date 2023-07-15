@@ -11,3 +11,6 @@ Faça a escolha da versão do seu windows, no meu caso escolhi de 64bits:
 ![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/65a1d96b-d58c-4a44-9c81-105477934751)
 
 3. PASSO
+
+Aguardo o download do arquivo de instalação geralmente fica na pasta DownLoad do sistema Windows:
+
