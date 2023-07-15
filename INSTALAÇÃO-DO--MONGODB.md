@@ -69,3 +69,8 @@ Digite ==> editar variáveis de Ambiente
 
 click em  Variáveis de ambiente conforme aponta a seta vermelha acima.
 
+PASSO
+
+![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/458cf1f2-83a1-4eff-8ee4-d14f71158547)
+
+
