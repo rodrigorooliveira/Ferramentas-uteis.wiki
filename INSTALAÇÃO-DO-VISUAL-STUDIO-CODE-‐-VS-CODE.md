@@ -5,3 +5,7 @@ PASSO
 Baixe o o arquivo de instalação no caso aqui seria para o Windows
 
 ![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/2a486981-492c-4cf6-8d7b-d8d19d0e4ec8)
+
+Faça a escolha da versão do seu windows, no meu caso escolhi de 64bits:
+
+![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/65a1d96b-d58c-4a44-9c81-105477934751)
