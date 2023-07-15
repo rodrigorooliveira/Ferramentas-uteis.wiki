@@ -74,3 +74,10 @@ PASSO
 ![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/458cf1f2-83a1-4eff-8ee4-d14f71158547)
 
 
+PASSO
+
+procure todo o caminho desde a raiz do sistema aonde foi instalado o seu MongoDB;
+fica instalado em c:/Arquivos de programas
+veja:
+
+![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/357ada65-6caf-4078-a417-0244359e8af3)
