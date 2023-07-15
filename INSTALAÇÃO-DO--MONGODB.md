@@ -96,4 +96,5 @@ copie todo o caminho até chegar em bin (copie com as teclas de Atalho Ctrl + c)
 
 Depois voltamos ao passo 3 novamente em variáveis de ambiente:
 
+![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/458cf1f2-83a1-4eff-8ee4-d14f71158547)
 
