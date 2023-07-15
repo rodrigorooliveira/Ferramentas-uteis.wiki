@@ -24,3 +24,9 @@ PASSO
 Depois click no MongoDB Shell, para instalar a linha de comando do MongoDB:
 
 ![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/2e0fcea2-5fe4-4e6e-b7b6-1dbb052643b2)
+
+Depois click MongoDB Compass GUI, versão interface gráfica do Mongo:
+
+![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/3ff13070-ca20-4816-9a3e-5ae6f98d7264)
+
+
