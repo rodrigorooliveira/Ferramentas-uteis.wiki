@@ -19,4 +19,8 @@ PASSO
 Depois clica-se em Tools:
 ![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/8fe5d45e-0614-4a59-8e91-5a170c4feb93)
 
+PASSO
 
+Depois click no MongoDB Shell, para instalar a linha de comando do MongoDB:
+
+![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/ec6b9904-bc6a-4470-9729-088d7d52be73)
