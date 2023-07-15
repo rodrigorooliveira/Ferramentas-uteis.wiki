@@ -18,11 +18,8 @@ Aguardo o download do arquivo de instalação geralmente fica na pasta DownLoad 
 
 click (duas vezes) sobre o arquivo para começar a instalação
 
-PASSO
+4. PASSO
 
 Aceita os termos do contrato:
+
 ![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/ad48d941-e20a-4a77-84b5-01f80315ceba)
-
-
-
-
