@@ -112,3 +112,7 @@ Cole o caminho copiado no passo 5 veja:
 
 
 Click no botão ok
+
+Pronto!!!
+
+Com isso a variável do sistema deverá está funcionando teste novamente!!!!
