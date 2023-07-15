@@ -106,4 +106,9 @@ Vai aparecer uma tela conforme a imagem abaixo:
 
 ![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/be3ba4e8-e5d2-4403-b43b-abed02963eef)
 
+Cole o caminho copiado no passo 5 veja:
 
+![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/036475ed-00b1-4615-a39a-4bfeb2664dc2)
+
+
+Click no botão ok
