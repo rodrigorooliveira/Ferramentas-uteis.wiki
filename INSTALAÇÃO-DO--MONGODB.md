@@ -98,3 +98,9 @@ Depois voltamos ao passo 3 novamente em variáveis de ambiente:
 
 ![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/458cf1f2-83a1-4eff-8ee4-d14f71158547)
 
+apecerá uma tela conforme a imagem abaixo click em novo:
+
+![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/eb9b15fc-a474-4907-98d5-9afa4142adbc)
+
+
+
