@@ -46,3 +46,8 @@ Depois click sobre o botão instalar:
 Aguardamos o final da instalação:
 
 ![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/eb946358-134e-43ff-81a5-6200a058d135)
+
+Basta clicar em concluir:
+
+![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/a92b4c74-5efc-4908-af4e-c2e052e4c71e)
+
