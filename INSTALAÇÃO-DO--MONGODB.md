@@ -64,3 +64,8 @@ Vá na busca do seu sistema Windows:
 ![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/1a289ab0-368e-477c-a51f-18aa3a4e2cbb)
 
 Digite ==> editar variáveis de Ambiente
+
+![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/30bf7bb2-94e5-4234-8065-43865240a123)
+
+click em  Variáveis de ambiente conforme aponta a seta vermelha acima.
+
