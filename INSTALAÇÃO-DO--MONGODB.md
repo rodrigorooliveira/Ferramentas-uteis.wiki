@@ -116,3 +116,9 @@ Click no botão ok
 Pronto!!!
 
 Com isso a variável do sistema deverá está funcionando teste novamente!!!!
+
+e deverá aparecer a tela conforme a imagem abaixo: (caso não aparece repita os passos):
+
+![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/9fb2e193-212f-4995-ba58-604a4c3db8f2)
+
+
