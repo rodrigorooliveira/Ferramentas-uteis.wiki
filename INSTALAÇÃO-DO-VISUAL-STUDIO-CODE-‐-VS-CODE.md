@@ -31,8 +31,14 @@ Continuo a clicar no botão próximo:
 
 ![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/23433bd6-e9a7-41e7-bc79-f7f1dc759dfc)
 
-PASSO
+6. PASSO
 
 Deixamos as opções marcadas conforme a imagem abaixo e clica-se novamente em próximo:
 
 ![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/171f9f1f-0980-4011-8eec-f19e434bb4d8)
+
+PASSO
+
+Depois click sobre o botão instalar:
+
+![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/4a3c3947-a1a0-4c32-818f-44908e34a63c)
