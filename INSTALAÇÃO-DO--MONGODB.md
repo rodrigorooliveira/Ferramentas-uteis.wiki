@@ -45,4 +45,9 @@ _### mongod_
 deverá aparecer uma tela como a imagem abaixo:
 
 
+![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/a8890332-b1df-40b6-9e7f-670af9764b23)
 
+
+***
+
+_No caso de não aparecer significa que precisamos configurar em nosso sistem operacional Windows a variável de sistema!!!_
