@@ -23,4 +23,4 @@ PASSO
 
 Depois click no MongoDB Shell, para instalar a linha de comando do MongoDB:
 
-![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/ec6b9904-bc6a-4470-9729-088d7d52be73)
+![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/2e0fcea2-5fe4-4e6e-b7b6-1dbb052643b2)
