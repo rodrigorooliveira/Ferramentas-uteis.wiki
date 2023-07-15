@@ -1,25 +1,25 @@
-PASSO
+1. PASSO
 
 vamos ao site do mongoDB ==> [Aqui](https://www.mongodb.com/)
 
-PASSO
+2. PASSO
 
 Depois clicamos em produtos:
 
 ![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/5f1feb49-5a73-4b11-b418-eb8e4621754f)
 
-PASSO
+3. PASSO
 
 Depois clica-se em Community Server:
 
 ![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/121934eb-af7d-43bb-809d-1a6115057dff)
 
-PASSO
+4. PASSO
 
 Depois clica-se em Tools:
 ![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/8fe5d45e-0614-4a59-8e91-5a170c4feb93)
 
-PASSO
+5. PASSO
 
 Depois click no MongoDB Shell, para instalar a linha de comando do MongoDB:
 
@@ -35,7 +35,7 @@ Depois click MongoDB Compass GUI, versão interface gráfica do Mongo:
 
 ***
 
-PASSO
+1. PASSO
  Vá ao prompt de comando do Windows e digite comando:
 
 _### mongod_
@@ -57,10 +57,10 @@ _No caso de não aparecer significa que precisamos configurar em nosso sistem op
 
 ### como configurar variável de sistema?
 
-PASSO
+2. PASSO
 
 Vá na busca do seu sistema Windows:
 
 ![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/1a289ab0-368e-477c-a51f-18aa3a4e2cbb)
 
-Digite ==> editar variáveis do sistema
+Digite ==> editar variáveis de Ambiente
