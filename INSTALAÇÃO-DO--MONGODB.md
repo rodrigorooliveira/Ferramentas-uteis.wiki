@@ -81,3 +81,10 @@ fica instalado em c:/Arquivos de programas
 veja:
 
 ![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/357ada65-6caf-4078-a417-0244359e8af3)
+
+PASSO
+
+vá entrando nas pastas até chegar na pasta bin, veja:
+
+![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/88fdc285-0594-4e0d-a22c-66c1913f4d96)
+
