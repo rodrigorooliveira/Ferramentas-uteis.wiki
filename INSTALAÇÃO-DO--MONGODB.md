@@ -7,3 +7,9 @@ PASSO
 Depois clicamos em produtos:
 
 ![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/5f1feb49-5a73-4b11-b418-eb8e4621754f)
+
+PASSO
+
+Depois clica-se em Community Server:
+
+![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/121934eb-af7d-43bb-809d-1a6115057dff)
