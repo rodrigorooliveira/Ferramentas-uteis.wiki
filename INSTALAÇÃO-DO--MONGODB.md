@@ -88,3 +88,6 @@ vá entrando nas pastas até chegar na pasta bin, veja:
 
 ![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/88fdc285-0594-4e0d-a22c-66c1913f4d96)
 
+copie todo o caminho até chegar em bin (copie com as teclas de Atalho Ctrl + c):
+
+![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/33b0bb66-d33c-4adb-8628-b8eb4da74853)
