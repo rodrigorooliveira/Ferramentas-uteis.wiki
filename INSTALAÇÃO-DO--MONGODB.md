@@ -51,3 +51,13 @@ deverá aparecer uma tela como a imagem abaixo:
 ***
 
 _No caso de não aparecer significa que precisamos configurar em nosso sistem operacional Windows a variável de sistema!!!_
+
+
+***
+
+### como configurar variável de sistema?
+
+PASSO
+
+Vá na busca do seu sistema Windows:
+
