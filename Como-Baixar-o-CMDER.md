@@ -24,3 +24,8 @@ Após click no link conforme imagem abaixo:
 Ao acessar o site role com a barra vertical para baixo do navegador e click no botão:
 
 ![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/f48f30df-4f88-4463-b812-285a07e7ddc6)
+
+depois aguarde o termino do Download:
+
+![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/aa178410-205d-4dfb-8821-bf3fdd863522)
+
