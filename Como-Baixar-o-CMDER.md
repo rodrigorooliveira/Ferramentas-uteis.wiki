@@ -29,3 +29,10 @@ depois aguarde o termino do Download:
 
 ![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/aa178410-205d-4dfb-8821-bf3fdd863522)
 
+
+***
+Depois verifique um arquivo .zip e descompacte o arquivo e pronto!!!! 
+já se pode utilizar O CMDER
+
+Dica:
+crie um atalho na sua barra de tarefas.
