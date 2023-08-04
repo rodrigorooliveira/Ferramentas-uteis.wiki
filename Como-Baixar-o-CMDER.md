@@ -19,3 +19,8 @@ Após click no link conforme imagem abaixo:
 
 ![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/43933201-99fd-4c67-ab1e-4524a81ce55c)
 
+***
+
+Ao acessar o site role com a barra vertical para baixo do navegador e click no botão:
+
+![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/f48f30df-4f88-4463-b812-285a07e7ddc6)
