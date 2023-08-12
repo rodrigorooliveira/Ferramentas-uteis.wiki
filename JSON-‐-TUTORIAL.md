@@ -4,3 +4,22 @@
 geralmente usado quandos os dados de um Servidor vão para a página.
 ***
 
+ * JSON significa Java Script Object N otation _ _
+*  JSON é um formato leve de intercâmbio de dados
+*  JSON é independente de linguagem 
+*  JSON é "autodescritivo" e fácil de entender
+
+A sintaxe JSON é derivada da sintaxe de notação de objeto JavaScript, mas o formato JSON é apenas texto. O código para leitura e geração de dados JSON pode ser escrito em qualquer linguagem de programação.
+
+***
+## Exemplo de JSON 
+
+_{_
+_"Funcionários":[_
+  _{"Nome":"João", "Sobrenome":"Henrique"},_
+  _{"Nome":"Anna", "Sobrenome":"Smith"},_
+  _{"Nome":"Paulo", "Sobrenome":"Sergio"}_
+_]_
+_}_
+
+***
