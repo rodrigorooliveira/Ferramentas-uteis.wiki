@@ -52,3 +52,11 @@ _]_
 No exemplo acima, o objeto "funcionários" é um array. Ele contém três objetos.
 
 Cada objeto é um registro de uma pessoa (com um nome e um sobrenome).
+
+***
+# Convertendo um texto JSON em um objeto JavaScript
+
+Let TextoRo =  '{ "Funcionarios" : [' +
+'{ "nome":"marcos" , "sobrenome":"silva" },' +
+'{ "nome":"beto" , "sobrenome":"lima" },' +
+'{ "nome":"maria" , "sobrenome":"pereira" } ]}';
