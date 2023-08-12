@@ -34,3 +34,5 @@ _}_
 * Chaves seguram objetos
 * Os colchetes contêm matrizes
 
+Dados JSON
+ dados(nome) e dados(valor) ==> dados(nome)="NOME" e dados(valor)="SOBRENOME"
