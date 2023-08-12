@@ -27,4 +27,10 @@ _}_
 ### devido a isso podemos converter um objeto em javascript em JSON.
 
 ***
+# Regras de sintaxe JSON
+
+* Os dados estão em pares nome/valor
+* Os dados são separados por vírgulas
+* Chaves seguram objetos
+* Os colchetes contêm matrizes
 
