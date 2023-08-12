@@ -62,3 +62,6 @@ Let TextoRo =  '{ "Funcionarios" : [' +
 '{ "nome":"maria" , "sobrenome":"pereira" } ]}';
 
 para converter vamos utilizar um a função interna do Javascript **_JSON.parse()_** que converte uma string em um objeto (javascript)
+
+
+**_const obj = JSON.parse(TextoRo);_**
