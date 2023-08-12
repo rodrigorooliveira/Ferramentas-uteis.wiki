@@ -36,3 +36,4 @@ _}_
 
 Dados JSON
  dados(nome) e dados(valor) ==> dados(nome)="NOME" e dados(valor)="SOBRENOME"
+_{"Nome":"José", "Sobrenome": "Oliveira"}_
