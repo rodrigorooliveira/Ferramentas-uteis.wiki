@@ -23,3 +23,8 @@ _]_
 _}_
 
 ***
+### Fazendo uma analise sintática podemos dizer que JSON é sintanticamente similar ao código para criar objetos em javascript.
+### devido a isso podemos converter um objeto em javascript em JSON.
+
+***
+
