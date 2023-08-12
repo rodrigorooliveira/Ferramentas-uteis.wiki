@@ -65,3 +65,7 @@ para converter vamos utilizar um a função interna do Javascript **_JSON.parse(
 
 
 **_const obj = JSON.parse(TextoRo);_**
+ 
+segue o modelo de uma home page 
+
+![image](https://github.com/rodrigorooliveira/Ferramentas-uteis/assets/68756450/54a1ceaf-f50f-4f36-9cd3-499ae6af6e16)
