@@ -40,4 +40,15 @@ _{"Nome":"José", "Sobrenome": "Oliveira"}_
 
 ***
 # Matriz JSON
+As matrizes JSON são escritas entre colchetes.
+Assim como em JavaScript, um array pode conter objetos:
 
+_"Funcionarios":[_
+_{"Nome":"Roberto", "Sobrenome": "Silva"},_
+_{"Nome":"Maria", "Sobrenome": "Izabel"},_
+_{"Nome":"Joana", "Sobrenome": "Mabel"}_
+_]_
+
+No exemplo acima, o objeto "funcionários" é um array. Ele contém três objetos.
+
+Cada objeto é um registro de uma pessoa (com um nome e um sobrenome).
