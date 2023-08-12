@@ -60,3 +60,5 @@ Let TextoRo =  '{ "Funcionarios" : [' +
 '{ "nome":"marcos" , "sobrenome":"silva" },' +
 '{ "nome":"beto" , "sobrenome":"lima" },' +
 '{ "nome":"maria" , "sobrenome":"pereira" } ]}';
+
+para converter vamos utilizar um a função interna do Javascript **_JSON.parse()_** que converte uma string em um objeto (javascript)
