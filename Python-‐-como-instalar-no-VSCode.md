@@ -22,6 +22,8 @@ depois clicar no botão
 <br>O Resultado será:
 <br>
 ![image](https://github.com/user-attachments/assets/cede3285-de6c-4dd7-8337-c8fb49be37cd)
+<br>Existe outra forma de executar, veja:<br>
+![image](https://github.com/user-attachments/assets/68dfbfb4-a481-4d66-ac58-460a76be00ff)
 
 
 
