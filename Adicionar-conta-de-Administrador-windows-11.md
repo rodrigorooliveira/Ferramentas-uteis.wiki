@@ -69,12 +69,16 @@ Resultado:<br>
 
 ***
 
-Adicionar Usuário no Grupo de Administradores Via Terminal
+## Adicionar Usuário no Grupo de Administradores Via Terminal
 
 ***
 comando:
 net localgroup administrators /add <nome-do-usuario><br>
 
-_**OBS: observar se o sistema está em inglês ou português se estiver em português trocar o administrators por administradores <br>**_
-exemplo:
-![image](https://github.com/user-attachments/assets/da90c939-1df6-44bc-9af9-d3e8ad64ef91)
+_**OBS: observar se o sistema Windows está em inglês ou português se estiver em português trocar o administrators por administradores <br>**_
+exemplo:<br>
+![image](https://github.com/user-attachments/assets/da90c939-1df6-44bc-9af9-d3e8ad64ef91)<br>
+Resultado:
+<br>
+![image](https://github.com/user-attachments/assets/9cae8032-c928-419d-89dc-fee4d1fdff02)
+
