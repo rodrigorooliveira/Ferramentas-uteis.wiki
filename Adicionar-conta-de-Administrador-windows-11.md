@@ -63,3 +63,18 @@ comando para criar um novo user via terminal Admin:
 net user <nome-do-usuario> <senha-do-usuario> /add /act:yes /expires:never [Aperta a tecla Enter]
 Exemplo:<br>
 ![image](https://github.com/user-attachments/assets/58dffa6e-0ee5-47a6-b94c-3b734c41f061)
+<br>
+Resultado:<br>
+![image](https://github.com/user-attachments/assets/126b1c00-ee8f-433e-9709-f2b44f16d50e)
+
+***
+
+Adicionar Usuário no Grupo de Administradores Via Terminal
+
+***
+comando:
+net localgroup administrators /add <nome-do-usuario><br>
+
+_**OBS: observar se o sistema está em inglês ou português se estiver em português trocar o administrators por administradores <br>**_
+exemplo:
+![image](https://github.com/user-attachments/assets/da90c939-1df6-44bc-9af9-d3e8ad64ef91)
