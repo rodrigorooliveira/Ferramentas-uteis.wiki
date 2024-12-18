@@ -43,3 +43,8 @@ depois iremos clicar na aba Associação de Grupo escolher dentre as opções a 
 ![image](https://github.com/user-attachments/assets/aa4b8300-78fc-42e5-8088-23ae617a0816)
 
 
+***
+
+# Utilizando A Linha de comando CLI
+
+***
