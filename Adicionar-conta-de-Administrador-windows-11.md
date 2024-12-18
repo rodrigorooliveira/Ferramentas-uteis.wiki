@@ -8,24 +8,29 @@ depois digite o seguinte comando==> control userpassword2 (e aperte a tecla [Ent
 irá aparecer uma tela como essa imagem abaixo:<br>
 ![{99BE7976-460F-4DAD-9BED-AF43205BEF3F}](https://github.com/user-attachments/assets/81338bc7-3ca6-44e6-a69b-18ba8881d7d5)
 <br>
-3º Passo.
-click no botão Adicionar conforme está circulado na imagem abaixo:<br>
-![image](https://github.com/user-attachments/assets/fc031c45-1276-43ea-b7eb-baf2a2a5fead)<br>
-4º Passo.
-irá aparecer uma tela para adicionar uma conta de e-mail da microsoft, mas iremos escolher<br>
-a opção ==> "Entrar sem uma conta Microsoft(não recomendado)" <br>
-veja na imagem abaixo circulado em vermelho:<br>
-![image](https://github.com/user-attachments/assets/e269e1aa-f8d9-47ec-832b-93b2629998d2)
+*3º Passo.
+ click no botão Adicionar conforme está circulado na imagem abaixo:<br>
+ ![image](https://github.com/user-attachments/assets/fc031c45-1276-43ea-b7eb-baf2a2a5fead)<br>
+*4º Passo.
+** irá aparecer uma tela para adicionar uma conta de e-mail da microsoft, mas iremos escolher<br>
+** a opção ==> "Entrar sem uma conta Microsoft(não recomendado)" <br>
+** veja na imagem abaixo circulado em vermelho:<br>
+** ![image](https://github.com/user-attachments/assets/e269e1aa-f8d9-47ec-832b-93b2629998d2)
 <br>
-Click no botão para inserir usuário local conforme está circulado na imagem abaixo:<br>
-![image](https://github.com/user-attachments/assets/a5e7d1cf-e702-47ba-951d-c96ae89bdd05)
+** Click no botão para inserir usuário local conforme está circulado na imagem abaixo:<br>
+** ![image](https://github.com/user-attachments/assets/a5e7d1cf-e702-47ba-951d-c96ae89bdd05)
 <br>
-5º Passo.
-digite usuário e senha e dica da senha conforme imagem abaixo:
+*5º Passo.
+** digite usuário e senha e dica da senha conforme imagem abaixo:
 <br>
-![{8B7BC2B7-CDB7-4F5D-9DB9-2C25F40C5CF4}](https://github.com/user-attachments/assets/14fea3cb-cd0c-4c05-80cc-1b8507a3d254)
-e resultado:<br>
-![{75F72DFB-5591-474E-A9F5-57DC5F1688C3}](https://github.com/user-attachments/assets/28958df5-4cd0-428b-b4e4-8509c7272f6c)
+** ![{8B7BC2B7-CDB7-4F5D-9DB9-2C25F40C5CF4}](https://github.com/user-attachments/assets/14fea3cb-cd0c-4c05-80cc-1b8507a3d254)<br>
+e resultado: <br>
+![{75F72DFB-5591-474E-A9F5-57DC5F1688C3}](https://github.com/user-attachments/assets/28958df5-4cd0-428b-b4e4-8509c7272f6c)<br>
+pronto!!! Temos a conta criada com sucesso!!!
+
+***
+
+# Alterar Conta para Administrador
 
 
 
