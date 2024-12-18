@@ -32,5 +32,14 @@ pronto!!! Temos a conta criada com sucesso!!!
 
 # Alterar Conta para Administrador
 
+***
+iremos clicar em Propriedades (conforme a está marcado em vermelho na imagem abaixo:
+<br>
+![image](https://github.com/user-attachments/assets/1df5c26f-fd1b-435a-a9c9-3f92ec05f254)
+<br>
+depois iremos clicar na aba Associação de Grupo escolher dentre as opções a opção Administrador:<br>
+![image](https://github.com/user-attachments/assets/b0d753d2-8ba5-48d2-88a4-6eb07a5f3a21)
+<br> depois click nos botões aplicar e ok: <br>
+![image](https://github.com/user-attachments/assets/aa4b8300-78fc-42e5-8088-23ae617a0816)
 
 
