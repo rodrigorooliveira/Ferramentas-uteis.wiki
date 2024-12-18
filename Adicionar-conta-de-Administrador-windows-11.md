@@ -48,3 +48,18 @@ depois iremos clicar na aba Associação de Grupo escolher dentre as opções a 
 # Utilizando A Linha de comando CLI
 
 ***
+1º Passo.
+Click com o botão direito do mouse e dentre as opções escolha a opção Terminal Administrator:<br>
+![image](https://github.com/user-attachments/assets/3bc0a687-7b8c-446b-b299-52baaa5cd2c4)
+<br>
+irá aparecer essa tela:<br>
+![image](https://github.com/user-attachments/assets/72dc9287-9a2a-4815-b5dd-fb2e2b5b37a3)
+
+***
+## Criando Novo Usuário
+
+***
+comando para criar um novo user via terminal Admin:
+net user <nome-do-usuario> <senha-do-usuario> /add /act:yes /expires:never [Aperta a tecla Enter]
+Exemplo:<br>
+![image](https://github.com/user-attachments/assets/58dffa6e-0ee5-47a6-b94c-3b734c41f061)
