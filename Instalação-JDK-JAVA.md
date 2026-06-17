@@ -13,6 +13,13 @@ Instale o JDK em computadores Windows realizando as ações descritas nos tópic
 Baixando o instalador do JDK
 Em um navegador, acesse a página de downloads do Java SE Development Kit 11 e clique em "Aceitar Contrato de Licença" . No menu "Download" , clique no link de download correspondente à .exesua versão do Windows.
 
+## Introdução ao uso do JDK
+Selecione "Java Development Kit" no menu Iniciar do Windows para acessar informações relacionadas à Documentação de Referência.
+
+Durante os processos de instalação e desinstalação do JDK, os itens do menu Iniciar são atualizados para que estejam associados à versão mais recente do JDK no sistema.
+<img width="608" height="176" alt="image" src="https://github.com/user-attachments/assets/e9821db1-f09f-4853-8f20-1c3a237844a2" />
+
+
 Baixe o arquivo . jdk-25.interim.update.patch_windows-x64_bin.exe
 
 Observação
